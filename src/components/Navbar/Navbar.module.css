@@ -1,0 +1,156 @@
+﻿.navbar {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1400px;
+    min-height: 48px;
+    padding: 8px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    z-index: 9999;
+    background: rgba(25, 13, 8, 0.96);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 14px;
+    color: var(--cream);
+}
+
+.logo {
+    font-family: var(--heading-font);
+    font-size: clamp(16px, 1.7vw, 24px);
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--caramel);
+    margin-right: 6px;
+}
+
+.navLinks {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 1.8vw, 28px);
+}
+
+.navLinks a {
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.navLinks a:hover {
+    color: var(--caramel);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contactButton {
+    padding: 11px 22px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #b66d3b, #df9a68);
+    color: #fff5e8;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.contactButton:hover {
+    background: #df9a68;
+}
+
+.menuButton {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--cream);
+    border: none;
+    padding: 6px;
+}
+
+.navbar a:focus-visible,
+.menuButton:focus-visible {
+    outline: 2px solid var(--caramel);
+    outline-offset: 4px;
+}
+
+@media (max-width: 1050px) {
+    .navbar {
+        width: 96%;
+        padding: 8px 14px;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 15px;
+    }
+
+    .menuButton {
+        display: flex;
+    }
+
+    .contactButton {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+
+    .navLinks {
+        display: none;
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        right: 0;
+        padding: 16px;
+        background: #190d08;
+        border: 1px solid #70452f;
+        border-radius: 14px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        max-height: calc(100dvh - 90px);
+        overflow-y: auto;
+        box-shadow: 0 12px 30px #00000040;
+    }
+
+    .navLinks.open {
+        display: flex;
+    }
+
+    .navLinks a {
+        padding: 14px;
+        border-radius: 8px;
+        font-size: 14px;
+    }
+
+    .navLinks a:hover {
+        background: var(--chocolate);
+    }
+}
+
+@media (max-width: 360px) {
+    .navbar {
+        padding: 8px;
+    }
+
+    .logo {
+        font-size: 13px;
+    }
+
+    .actions {
+        gap: 5px;
+    }
+
+    .contactButton {
+        padding: 9px 10px;
+        font-size: 10px;
+    }
+}

@@ -1,0 +1,100 @@
+﻿.projects {
+    position: relative;
+    background: var(--espresso);
+    color: var(--cream);
+    padding: 90px 8%;
+}
+
+.heading {
+    max-width: 1200px;
+    margin: 0 auto 45px;
+}
+
+.heading span {
+    display: none;
+}
+
+.heading h2 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+    font-size: clamp(42px, 5.5vw, 80px);
+    line-height: 1;
+}
+
+.stack {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 30vh;
+    overflow: visible;
+}
+
+@media (max-width: 768px) {
+    .projects {
+        padding: 65px 6%;
+    }
+
+    .heading {
+        margin-bottom: 30px;
+    }
+}
+
+/* Compact additional projects */
+
+.moreProjects {
+    max-width: 1200px;
+    margin: 30px auto 0;
+}
+
+.moreProjects h3 {
+    font-family: var(--heading-font);
+    font-size: clamp(30px, 3.5vw, 48px);
+    font-weight: 400;
+    margin-bottom: 28px;
+}
+
+.moreProject {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 22px 0;
+    border-bottom: 1px solid rgba(255, 231, 197, .25);
+    transition: color .2s ease;
+}
+
+.moreProject:hover {
+    color: var(--caramel);
+}
+
+.moreProject > span:first-child {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.moreProject strong {
+    font-size: clamp(17px, 1.5vw, 22px);
+    font-weight: 600;
+}
+
+.moreProject small {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: .7;
+}
+
+.moreProject > span:last-child {
+    font-size: 24px;
+}
+
+.allRepos {
+    display: inline-block;
+    margin-top: 28px;
+    color: var(--caramel);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .08em;
+}
